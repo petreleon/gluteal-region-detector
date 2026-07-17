@@ -1,0 +1,130 @@
+{
+  "split": "test",
+  "images": 8,
+  "confidence_threshold": 0.2,
+  "metrics": {
+    "precision": 0.9122,
+    "recall": 0.25,
+    "map50": 0.3383,
+    "map50_95": 0.1143
+  },
+  "per_image_predictions": [
+    {
+      "image": "gluteal_002.jpg",
+      "predictions": []
+    },
+    {
+      "image": "gluteal_008.jpg",
+      "predictions": []
+    },
+    {
+      "image": "gluteal_009.jpg",
+      "predictions": []
+    },
+    {
+      "image": "gluteal_015.jpg",
+      "predictions": []
+    },
+    {
+      "image": "gluteal_016.jpg",
+      "predictions": [
+        {
+          "xyxy": [
+            642,
+            903,
+            784,
+            1048
+          ],
+          "confidence": 0.3486
+        },
+        {
+          "xyxy": [
+            648,
+            912,
+            795,
+            1039
+          ],
+          "confidence": 0.3014
+        }
+      ]
+    },
+    {
+      "image": "gluteal_018.jpg",
+      "predictions": []
+    },
+    {
+      "image": "gluteal_041.jpg",
+      "predictions": [
+        {
+          "xyxy": [
+            457,
+            978,
+            583,
+            1125
+          ],
+          "confidence": 0.4116
+        },
+        {
+          "xyxy": [
+            462,
+            982,
+            593,
+            1131
+          ],
+          "confidence": 0.2949
+        },
+        {
+          "xyxy": [
+            458,
+            970,
+            589,
+            1113
+          ],
+          "confidence": 0.2474
+        },
+        {
+          "xyxy": [
+            455,
+            962,
+            582,
+            1109
+          ],
+          "confidence": 0.2404
+        }
+      ]
+    },
+    {
+      "image": "gluteal_048.jpg",
+      "predictions": [
+        {
+          "xyxy": [
+            230,
+            1019,
+            409,
+            1176
+          ],
+          "confidence": 0.2766
+        },
+        {
+          "xyxy": [
+            222,
+            1029,
+            399,
+            1172
+          ],
+          "confidence": 0.219
+        },
+        {
+          "xyxy": [
+            219,
+            1043,
+            403,
+            1224
+          ],
+          "confidence": 0.2008
+        }
+      ]
+    }
+  ],
+  "legend": "blue = reference label; yellow = trained model prediction"
+}

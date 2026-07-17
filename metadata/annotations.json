@@ -1,0 +1,1226 @@
+[
+  {
+    "id": "gluteal_026",
+    "box_xyxy": [
+      487,
+      388,
+      571,
+      493
+    ],
+    "width": 1080,
+    "height": 720,
+    "source": {
+      "unsplash_id": "pr758kLubG4",
+      "title": "Person in a green jacket running through a field.",
+      "photo_page": "https://unsplash.com/photos/person-in-a-green-jacket-running-through-a-field-pr758kLubG4",
+      "download_location": "https://api.unsplash.com/photos/pr758kLubG4/download?ixid=M3wxMjA3fDB8MXxzZWFyY2h8M3x8YWR1bHQlMjBtYW4lMjBydW5uaW5nJTIwYmFjayUyMHZpZXd8ZW58MHx8fHwxNzg0MzAyODQ2fDA",
+      "creator": "Amos K",
+      "creator_page": "https://unsplash.com/@tychicus",
+      "query": "adult man running back view",
+      "image_url": "https://images.unsplash.com/photo-1768470610918-eb8a88499710?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMjA3fDB8MXxzZWFyY2h8M3x8YWR1bHQlMjBtYW4lMjBydW5uaW5nJTIwYmFjayUyMHZpZXd8ZW58MHx8fHwxNzg0MzAyODQ2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "local_filename": "unsplash_043.jpg"
+    },
+    "split": "train",
+    "image_path": "work/gluteal_detector_unsplash/prepared/dataset/images/train/gluteal_026.jpg"
+  },
+  {
+    "id": "gluteal_024",
+    "box_xyxy": [
+      472,
+      478,
+      601,
+      617
+    ],
+    "width": 1080,
+    "height": 864,
+    "source": {
+      "unsplash_id": "9XT0km6oyVM",
+      "title": "a person walking down a sidewalk",
+      "photo_page": "https://unsplash.com/photos/a-person-walking-down-a-sidewalk-9XT0km6oyVM",
+      "download_location": "https://api.unsplash.com/photos/9XT0km6oyVM/download?ixid=M3wxMjA3fDB8MXxzZWFyY2h8MjB8fGFkdWx0JTIwd29tYW4lMjB3YWxraW5nJTIwYmFjayUyMHZpZXd8ZW58MHx8fHwxNzg0MzAyODQ0fDA",
+      "creator": "Mathias Reding",
+      "creator_page": "https://unsplash.com/@matreding",
+      "query": "adult woman walking back view",
+      "image_url": "https://images.unsplash.com/photo-1655389156247-4b2f3c49f0a7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMjA3fDB8MXxzZWFyY2h8MjB8fGFkdWx0JTIwd29tYW4lMjB3YWxraW5nJTIwYmFjayUyMHZpZXd8ZW58MHx8fHwxNzg0MzAyODQ0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "local_filename": "unsplash_040.jpg"
+    },
+    "split": "train",
+    "image_path": "work/gluteal_detector_unsplash/prepared/dataset/images/train/gluteal_024.jpg"
+  },
+  {
+    "id": "gluteal_020",
+    "box_xyxy": [
+      412,
+      1066,
+      584,
+      1272
+    ],
+    "width": 1080,
+    "height": 1620,
+    "source": {
+      "unsplash_id": "hCKOfhUHXTM",
+      "title": "a woman walking down a street carrying a purse",
+      "photo_page": "https://unsplash.com/photos/a-woman-walking-down-a-street-carrying-a-purse-hCKOfhUHXTM",
+      "download_location": "https://api.unsplash.com/photos/hCKOfhUHXTM/download?ixid=M3wxMjA3fDB8MXxzZWFyY2h8MTV8fGFkdWx0JTIwd29tYW4lMjB3YWxraW5nJTIwYmFjayUyMHZpZXd8ZW58MHx8fHwxNzg0MzAyODQ0fDA",
+      "creator": "Andrey K",
+      "creator_page": "https://unsplash.com/@anamnesis33",
+      "query": "adult woman walking back view",
+      "image_url": "https://images.unsplash.com/photo-1715625340992-c201affff858?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMjA3fDB8MXxzZWFyY2h8MTV8fGFkdWx0JTIwd29tYW4lMjB3YWxraW5nJTIwYmFjayUyMHZpZXd8ZW58MHx8fHwxNzg0MzAyODQ0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "local_filename": "unsplash_035.jpg"
+    },
+    "split": "train",
+    "image_path": "work/gluteal_detector_unsplash/prepared/dataset/images/train/gluteal_020.jpg"
+  },
+  {
+    "id": "gluteal_012",
+    "box_xyxy": [
+      425,
+      795,
+      597,
+      1007
+    ],
+    "width": 1080,
+    "height": 1439,
+    "source": {
+      "unsplash_id": "AzSrMlMH_Qo",
+      "title": "Man walks along path with city skyline background",
+      "photo_page": "https://unsplash.com/photos/man-walks-along-path-with-city-skyline-background-AzSrMlMH_Qo",
+      "download_location": "https://api.unsplash.com/photos/AzSrMlMH_Qo/download?ixid=M3wxMjA3fDB8MXxzZWFyY2h8MjB8fGFkdWx0JTIwbWFuJTIwd2Fsa2luZyUyMGJhY2slMjB2aWV3fGVufDB8fHx8MTc4NDMwMjg0Mnww",
+      "creator": "Gurchetan Singh",
+      "creator_page": "https://unsplash.com/@gurchetan",
+      "query": "adult man walking back view",
+      "image_url": "https://images.unsplash.com/photo-1775985887364-d3004b8b1a62?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMjA3fDB8MXxzZWFyY2h8MjB8fGFkdWx0JTIwbWFuJTIwd2Fsa2luZyUyMGJhY2slMjB2aWV3fGVufDB8fHx8MTc4NDMwMjg0Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "local_filename": "unsplash_020.jpg"
+    },
+    "split": "train",
+    "image_path": "work/gluteal_detector_unsplash/prepared/dataset/images/train/gluteal_012.jpg"
+  },
+  {
+    "id": "gluteal_005",
+    "box_xyxy": [
+      405,
+      776,
+      675,
+      1076
+    ],
+    "width": 1080,
+    "height": 1620,
+    "source": {
+      "unsplash_id": "2ZBhO0zBO5k",
+      "title": "a black and white photo of a man walking",
+      "photo_page": "https://unsplash.com/photos/a-black-and-white-photo-of-a-man-walking-2ZBhO0zBO5k",
+      "download_location": "https://api.unsplash.com/photos/2ZBhO0zBO5k/download?ixid=M3wxMjA3fDB8MXxzZWFyY2h8N3x8YWR1bHQlMjBtYW4lMjB3YWxraW5nJTIwYmFjayUyMHZpZXd8ZW58MHx8fHwxNzg0MzAyODQyfDA",
+      "creator": "selcuk sarikoz",
+      "creator_page": "https://unsplash.com/@funnyturkishdude",
+      "query": "adult man walking back view",
+      "image_url": "https://images.unsplash.com/photo-1680515837641-bb4b6cbebe8a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMjA3fDB8MXxzZWFyY2h8N3x8YWR1bHQlMjBtYW4lMjB3YWxraW5nJTIwYmFjayUyMHZpZXd8ZW58MHx8fHwxNzg0MzAyODQyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "local_filename": "unsplash_007.jpg"
+    },
+    "split": "train",
+    "image_path": "work/gluteal_detector_unsplash/prepared/dataset/images/train/gluteal_005.jpg"
+  },
+  {
+    "id": "gluteal_046",
+    "box_xyxy": [
+      261,
+      485,
+      305,
+      560
+    ],
+    "width": 1080,
+    "height": 716,
+    "source": {
+      "unsplash_id": "BSIcjC7BaBs",
+      "title": "a person with a backpack standing on top of a mountain",
+      "photo_page": "https://unsplash.com/photos/a-person-with-a-backpack-standing-on-top-of-a-mountain-BSIcjC7BaBs",
+      "download_location": "https://api.unsplash.com/photos/BSIcjC7BaBs/download?ixid=M3wxMjA3fDB8MXxzZWFyY2h8Nnx8YWR1bHQlMjBoaWtlciUyMGJhY2slMjB2aWV3fGVufDB8fHx8MTc4NDMwMjg1MHww",
+      "creator": "Raquel Fereshetian",
+      "creator_page": "https://unsplash.com/@raquellucine",
+      "query": "adult hiker back view",
+      "image_url": "https://images.unsplash.com/photo-1682610683605-cfb3d3d1d3c8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMjA3fDB8MXxzZWFyY2h8Nnx8YWR1bHQlMjBoaWtlciUyMGJhY2slMjB2aWV3fGVufDB8fHx8MTc4NDMwMjg1MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "local_filename": "unsplash_074.jpg"
+    },
+    "split": "train",
+    "image_path": "work/gluteal_detector_unsplash/prepared/dataset/images/train/gluteal_046.jpg"
+  },
+  {
+    "id": "gluteal_027",
+    "box_xyxy": [
+      585,
+      629,
+      831,
+      718
+    ],
+    "width": 1080,
+    "height": 719,
+    "source": {
+      "unsplash_id": "6ztRjplRXsM",
+      "title": "Young handsome runner outside in sunny autumn nature, rear view",
+      "photo_page": "https://unsplash.com/photos/young-handsome-runner-outside-in-sunny-autumn-nature-rear-view-6ztRjplRXsM",
+      "download_location": "https://api.unsplash.com/photos/6ztRjplRXsM/download?ixid=M3wxMjA3fDB8MXxzZWFyY2h8NXx8YWR1bHQlMjBtYW4lMjBydW5uaW5nJTIwYmFjayUyMHZpZXd8ZW58MHx8fHwxNzg0MzAyODQ2fDA",
+      "creator": "Getty Images",
+      "creator_page": "https://unsplash.com/@gettyimages",
+      "query": "adult man running back view",
+      "image_url": "https://plus.unsplash.com/premium_photo-1663133530127-a5985471f8db?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMjA3fDB8MXxzZWFyY2h8NXx8YWR1bHQlMjBtYW4lMjBydW5uaW5nJTIwYmFjayUyMHZpZXd8ZW58MHx8fHwxNzg0MzAyODQ2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "local_filename": "unsplash_044.jpg"
+    },
+    "split": "train",
+    "image_path": "work/gluteal_detector_unsplash/prepared/dataset/images/train/gluteal_027.jpg"
+  },
+  {
+    "id": "gluteal_010",
+    "box_xyxy": [
+      477,
+      452,
+      612,
+      599
+    ],
+    "width": 1080,
+    "height": 726,
+    "source": {
+      "unsplash_id": "nQSgyIoD1hY",
+      "title": "Handsome mature businessman walking in a city. Rear view.",
+      "photo_page": "https://unsplash.com/photos/handsome-mature-businessman-walking-in-a-city-rear-view-nQSgyIoD1hY",
+      "download_location": "https://api.unsplash.com/photos/nQSgyIoD1hY/download?ixid=M3wxMjA3fDB8MXxzZWFyY2h8MTd8fGFkdWx0JTIwbWFuJTIwd2Fsa2luZyUyMGJhY2slMjB2aWV3fGVufDB8fHx8MTc4NDMwMjg0Mnww",
+      "creator": "Getty Images",
+      "creator_page": "https://unsplash.com/@gettyimages",
+      "query": "adult man walking back view",
+      "image_url": "https://plus.unsplash.com/premium_photo-1681822295968-634b6a805600?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMjA3fDB8MXxzZWFyY2h8MTd8fGFkdWx0JTIwbWFuJTIwd2Fsa2luZyUyMGJhY2slMjB2aWV3fGVufDB8fHx8MTc4NDMwMjg0Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "local_filename": "unsplash_017.jpg"
+    },
+    "split": "train",
+    "image_path": "work/gluteal_detector_unsplash/prepared/dataset/images/train/gluteal_010.jpg"
+  },
+  {
+    "id": "gluteal_030",
+    "box_xyxy": [
+      310,
+      597,
+      522,
+      705
+    ],
+    "width": 1080,
+    "height": 706,
+    "source": {
+      "unsplash_id": "m-DEV7Cp8tI",
+      "title": "Young handsome runner outside in sunny autumn nature",
+      "photo_page": "https://unsplash.com/photos/young-handsome-runner-outside-in-sunny-autumn-nature-m-DEV7Cp8tI",
+      "download_location": "https://api.unsplash.com/photos/m-DEV7Cp8tI/download?ixid=M3wxMjA3fDB8MXxzZWFyY2h8OXx8YWR1bHQlMjBtYW4lMjBydW5uaW5nJTIwYmFjayUyMHZpZXd8ZW58MHx8fHwxNzg0MzAyODQ2fDA",
+      "creator": "Getty Images",
+      "creator_page": "https://unsplash.com/@gettyimages",
+      "query": "adult man running back view",
+      "image_url": "https://plus.unsplash.com/premium_photo-1663127664849-fc91817fc419?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMjA3fDB8MXxzZWFyY2h8OXx8YWR1bHQlMjBtYW4lMjBydW5uaW5nJTIwYmFjayUyMHZpZXd8ZW58MHx8fHwxNzg0MzAyODQ2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "local_filename": "unsplash_048.jpg"
+    },
+    "split": "train",
+    "image_path": "work/gluteal_detector_unsplash/prepared/dataset/images/train/gluteal_030.jpg"
+  },
+  {
+    "id": "gluteal_017",
+    "box_xyxy": [
+      791,
+      306,
+      877,
+      431
+    ],
+    "width": 1080,
+    "height": 720,
+    "source": {
+      "unsplash_id": "NcnCOfgbHZI",
+      "title": "woman in black leather jacket standing on street during daytime",
+      "photo_page": "https://unsplash.com/photos/woman-in-black-leather-jacket-standing-on-street-during-daytime-NcnCOfgbHZI",
+      "download_location": "https://api.unsplash.com/photos/NcnCOfgbHZI/download?ixid=M3wxMjA3fDB8MXxzZWFyY2h8OHx8YWR1bHQlMjB3b21hbiUyMHdhbGtpbmclMjBiYWNrJTIwdmlld3xlbnwwfHx8fDE3ODQzMDI4NDR8MA",
+      "creator": "Jon Tyson",
+      "creator_page": "https://unsplash.com/@jontyson",
+      "query": "adult woman walking back view",
+      "image_url": "https://images.unsplash.com/photo-1622112562663-2e61a01caa4a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMjA3fDB8MXxzZWFyY2h8OHx8YWR1bHQlMjB3b21hbiUyMHdhbGtpbmclMjBiYWNrJTIwdmlld3xlbnwwfHx8fDE3ODQzMDI4NDR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "local_filename": "unsplash_028.jpg"
+    },
+    "split": "train",
+    "image_path": "work/gluteal_detector_unsplash/prepared/dataset/images/train/gluteal_017.jpg"
+  },
+  {
+    "id": "gluteal_032",
+    "box_xyxy": [
+      374,
+      621,
+      581,
+      719
+    ],
+    "width": 1080,
+    "height": 720,
+    "source": {
+      "unsplash_id": "tFaJOKVC2J0",
+      "title": "woman standing near tree looking below",
+      "photo_page": "https://unsplash.com/photos/woman-standing-near-tree-looking-below-tFaJOKVC2J0",
+      "download_location": "https://api.unsplash.com/photos/tFaJOKVC2J0/download?ixid=M3wxMjA3fDB8MXxzZWFyY2h8Mnx8YWR1bHQlMjB3b21hbiUyMHJ1bm5pbmclMjBiYWNrJTIwdmlld3xlbnwwfHx8fDE3ODQzMDI4NDd8MA",
+      "creator": "Morgan Sarkissian",
+      "creator_page": "https://unsplash.com/@morgan_inspired",
+      "query": "adult woman running back view",
+      "image_url": "https://images.unsplash.com/photo-1528656707959-c9dc050e4841?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMjA3fDB8MXxzZWFyY2h8Mnx8YWR1bHQlMjB3b21hbiUyMHJ1bm5pbmclMjBiYWNrJTIwdmlld3xlbnwwfHx8fDE3ODQzMDI4NDd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "local_filename": "unsplash_053.jpg"
+    },
+    "split": "train",
+    "image_path": "work/gluteal_detector_unsplash/prepared/dataset/images/train/gluteal_032.jpg"
+  },
+  {
+    "id": "gluteal_022",
+    "box_xyxy": [
+      501,
+      337,
+      609,
+      441
+    ],
+    "width": 1080,
+    "height": 720,
+    "source": {
+      "unsplash_id": "W3q2fGANQ5I",
+      "title": "A woman walks towards a city skyline with modern buildings.",
+      "photo_page": "https://unsplash.com/photos/a-woman-walks-towards-a-city-skyline-with-modern-buildings-W3q2fGANQ5I",
+      "download_location": "https://api.unsplash.com/photos/W3q2fGANQ5I/download?ixid=M3wxMjA3fDB8MXxzZWFyY2h8MTh8fGFkdWx0JTIwd29tYW4lMjB3YWxraW5nJTIwYmFjayUyMHZpZXd8ZW58MHx8fHwxNzg0MzAyODQ0fDA",
+      "creator": "Zulfugar Karimov",
+      "creator_page": "https://unsplash.com/@zulfugarkarimov",
+      "query": "adult woman walking back view",
+      "image_url": "https://images.unsplash.com/photo-1783746893498-108bf225b002?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMjA3fDB8MXxzZWFyY2h8MTh8fGFkdWx0JTIwd29tYW4lMjB3YWxraW5nJTIwYmFjayUyMHZpZXd8ZW58MHx8fHwxNzg0MzAyODQ0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "local_filename": "unsplash_038.jpg"
+    },
+    "split": "train",
+    "image_path": "work/gluteal_detector_unsplash/prepared/dataset/images/train/gluteal_022.jpg"
+  },
+  {
+    "id": "gluteal_013",
+    "box_xyxy": [
+      524,
+      998,
+      580,
+      1063
+    ],
+    "width": 1080,
+    "height": 1618,
+    "source": {
+      "unsplash_id": "eZqvZNaL4Hc",
+      "title": "a woman in a red dress walking down a path",
+      "photo_page": "https://unsplash.com/photos/a-woman-in-a-red-dress-walking-down-a-path-eZqvZNaL4Hc",
+      "download_location": "https://api.unsplash.com/photos/eZqvZNaL4Hc/download?ixid=M3wxMjA3fDB8MXxzZWFyY2h8Mnx8YWR1bHQlMjB3b21hbiUyMHdhbGtpbmclMjBiYWNrJTIwdmlld3xlbnwwfHx8fDE3ODQzMDI4NDR8MA",
+      "creator": "Ummano Dias",
+      "creator_page": "https://unsplash.com/@ummano",
+      "query": "adult woman walking back view",
+      "image_url": "https://images.unsplash.com/photo-1700070220976-1f167b2a92f7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMjA3fDB8MXxzZWFyY2h8Mnx8YWR1bHQlMjB3b21hbiUyMHdhbGtpbmclMjBiYWNrJTIwdmlld3xlbnwwfHx8fDE3ODQzMDI4NDR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "local_filename": "unsplash_022.jpg"
+    },
+    "split": "train",
+    "image_path": "work/gluteal_detector_unsplash/prepared/dataset/images/train/gluteal_013.jpg"
+  },
+  {
+    "id": "gluteal_004",
+    "box_xyxy": [
+      488,
+      881,
+      606,
+      1013
+    ],
+    "width": 1080,
+    "height": 1397,
+    "source": {
+      "unsplash_id": "WvjzOGhnva8",
+      "title": "An elderly man walks along a city sidewalk.",
+      "photo_page": "https://unsplash.com/photos/an-elderly-man-walks-along-a-city-sidewalk-WvjzOGhnva8",
+      "download_location": "https://api.unsplash.com/photos/WvjzOGhnva8/download?ixid=M3wxMjA3fDB8MXxzZWFyY2h8Nnx8YWR1bHQlMjBtYW4lMjB3YWxraW5nJTIwYmFjayUyMHZpZXd8ZW58MHx8fHwxNzg0MzAyODQyfDA",
+      "creator": "Janusz Walczak",
+      "creator_page": "https://unsplash.com/@jwvein",
+      "query": "adult man walking back view",
+      "image_url": "https://images.unsplash.com/photo-1742143300006-6ff02d43d295?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMjA3fDB8MXxzZWFyY2h8Nnx8YWR1bHQlMjBtYW4lMjB3YWxraW5nJTIwYmFjayUyMHZpZXd8ZW58MHx8fHwxNzg0MzAyODQyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "local_filename": "unsplash_006.jpg"
+    },
+    "split": "train",
+    "image_path": "work/gluteal_detector_unsplash/prepared/dataset/images/train/gluteal_004.jpg"
+  },
+  {
+    "id": "gluteal_040",
+    "box_xyxy": [
+      427,
+      459,
+      538,
+      617
+    ],
+    "width": 1080,
+    "height": 720,
+    "source": {
+      "unsplash_id": "TM8SEhN1V0U",
+      "title": "Woman in red top looking at modern city buildings.",
+      "photo_page": "https://unsplash.com/photos/woman-in-red-top-looking-at-modern-city-buildings-TM8SEhN1V0U",
+      "download_location": "https://api.unsplash.com/photos/TM8SEhN1V0U/download?ixid=M3wxMjA3fDB8MXxzZWFyY2h8MTJ8fGFkdWx0JTIwd29tYW4lMjBydW5uaW5nJTIwYmFjayUyMHZpZXd8ZW58MHx8fHwxNzg0MzAyODQ3fDA",
+      "creator": "Zulfugar Karimov",
+      "creator_page": "https://unsplash.com/@zulfugarkarimov",
+      "query": "adult woman running back view",
+      "image_url": "https://images.unsplash.com/photo-1783701329965-6ff73054f157?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMjA3fDB8MXxzZWFyY2h8MTJ8fGFkdWx0JTIwd29tYW4lMjBydW5uaW5nJTIwYmFjayUyMHZpZXd8ZW58MHx8fHwxNzg0MzAyODQ3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "local_filename": "unsplash_063.jpg"
+    },
+    "split": "train",
+    "image_path": "work/gluteal_detector_unsplash/prepared/dataset/images/train/gluteal_040.jpg"
+  },
+  {
+    "id": "gluteal_039",
+    "box_xyxy": [
+      399,
+      799,
+      577,
+      1067
+    ],
+    "width": 1080,
+    "height": 1620,
+    "source": {
+      "unsplash_id": "F71G4-KqE_U",
+      "title": "a woman running down a road with trees in the background",
+      "photo_page": "https://unsplash.com/photos/a-woman-running-down-a-road-with-trees-in-the-background-F71G4-KqE_U",
+      "download_location": "https://api.unsplash.com/photos/F71G4-KqE_U/download?ixid=M3wxMjA3fDB8MXxzZWFyY2h8OXx8YWR1bHQlMjB3b21hbiUyMHJ1bm5pbmclMjBiYWNrJTIwdmlld3xlbnwwfHx8fDE3ODQzMDI4NDd8MA",
+      "creator": "Fellipe Ditadi",
+      "creator_page": "https://unsplash.com/@ditadi",
+      "query": "adult woman running back view",
+      "image_url": "https://plus.unsplash.com/premium_photo-1674605365739-a4900ec815a6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMjA3fDB8MXxzZWFyY2h8OXx8YWR1bHQlMjB3b21hbiUyMHJ1bm5pbmclMjBiYWNrJTIwdmlld3xlbnwwfHx8fDE3ODQzMDI4NDd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "local_filename": "unsplash_060.jpg"
+    },
+    "split": "train",
+    "image_path": "work/gluteal_detector_unsplash/prepared/dataset/images/train/gluteal_039.jpg"
+  },
+  {
+    "id": "gluteal_011",
+    "box_xyxy": [
+      509,
+      1006,
+      598,
+      1113
+    ],
+    "width": 1080,
+    "height": 1620,
+    "source": {
+      "unsplash_id": "BKIGyMP_A-o",
+      "title": "Man with backpack walking on elevated walkway",
+      "photo_page": "https://unsplash.com/photos/man-with-backpack-walking-on-elevated-walkway-BKIGyMP_A-o",
+      "download_location": "https://api.unsplash.com/photos/BKIGyMP_A-o/download?ixid=M3wxMjA3fDB8MXxzZWFyY2h8MTl8fGFkdWx0JTIwbWFuJTIwd2Fsa2luZyUyMGJhY2slMjB2aWV3fGVufDB8fHx8MTc4NDMwMjg0Mnww",
+      "creator": "Leongsan",
+      "creator_page": "https://unsplash.com/@leongsan",
+      "query": "adult man walking back view",
+      "image_url": "https://images.unsplash.com/photo-1777306488037-5544474c33b8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMjA3fDB8MXxzZWFyY2h8MTl8fGFkdWx0JTIwbWFuJTIwd2Fsa2luZyUyMGJhY2slMjB2aWV3fGVufDB8fHx8MTc4NDMwMjg0Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "local_filename": "unsplash_019.jpg"
+    },
+    "split": "train",
+    "image_path": "work/gluteal_detector_unsplash/prepared/dataset/images/train/gluteal_011.jpg"
+  },
+  {
+    "id": "gluteal_025",
+    "box_xyxy": [
+      605,
+      342,
+      647,
+      442
+    ],
+    "width": 1080,
+    "height": 720,
+    "source": {
+      "unsplash_id": "_7PWtMnrxU0",
+      "title": "A runner gains speed in a blurry motion.",
+      "photo_page": "https://unsplash.com/photos/a-runner-gains-speed-in-a-blurry-motion-_7PWtMnrxU0",
+      "download_location": "https://api.unsplash.com/photos/_7PWtMnrxU0/download?ixid=M3wxMjA3fDB8MXxzZWFyY2h8MXx8YWR1bHQlMjBtYW4lMjBydW5uaW5nJTIwYmFjayUyMHZpZXd8ZW58MHx8fHwxNzg0MzAyODQ2fDA",
+      "creator": "Renato Leal",
+      "creator_page": "https://unsplash.com/@renatoaleal",
+      "query": "adult man running back view",
+      "image_url": "https://plus.unsplash.com/premium_photo-1753737684873-3d0d92efc13e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMjA3fDB8MXxzZWFyY2h8MXx8YWR1bHQlMjBtYW4lMjBydW5uaW5nJTIwYmFjayUyMHZpZXd8ZW58MHx8fHwxNzg0MzAyODQ2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "local_filename": "unsplash_041.jpg"
+    },
+    "split": "train",
+    "image_path": "work/gluteal_detector_unsplash/prepared/dataset/images/train/gluteal_025.jpg"
+  },
+  {
+    "id": "gluteal_036",
+    "box_xyxy": [
+      445,
+      801,
+      621,
+      1002
+    ],
+    "width": 1080,
+    "height": 1620,
+    "source": {
+      "unsplash_id": "jvfQhYi3B1A",
+      "title": "Woman walking on a path towards a rocky hill",
+      "photo_page": "https://unsplash.com/photos/woman-walking-on-a-path-towards-a-rocky-hill-jvfQhYi3B1A",
+      "download_location": "https://api.unsplash.com/photos/jvfQhYi3B1A/download?ixid=M3wxMjA3fDB8MXxzZWFyY2h8Nnx8YWR1bHQlMjB3b21hbiUyMHJ1bm5pbmclMjBiYWNrJTIwdmlld3xlbnwwfHx8fDE3ODQzMDI4NDd8MA",
+      "creator": "Devin Avery",
+      "creator_page": "https://unsplash.com/@devintavery",
+      "query": "adult woman running back view",
+      "image_url": "https://images.unsplash.com/photo-1778506200773-bfdffd183753?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMjA3fDB8MXxzZWFyY2h8Nnx8YWR1bHQlMjB3b21hbiUyMHJ1bm5pbmclMjBiYWNrJTIwdmlld3xlbnwwfHx8fDE3ODQzMDI4NDd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "local_filename": "unsplash_057.jpg"
+    },
+    "split": "train",
+    "image_path": "work/gluteal_detector_unsplash/prepared/dataset/images/train/gluteal_036.jpg"
+  },
+  {
+    "id": "gluteal_001",
+    "box_xyxy": [
+      393,
+      516,
+      497,
+      630
+    ],
+    "width": 1080,
+    "height": 1620,
+    "source": {
+      "unsplash_id": "ltUwe2lr5QA",
+      "title": "a man walking down a path in a field",
+      "photo_page": "https://unsplash.com/photos/a-man-walking-down-a-path-in-a-field-ltUwe2lr5QA",
+      "download_location": "https://api.unsplash.com/photos/ltUwe2lr5QA/download?ixid=M3wxMjA3fDB8MXxzZWFyY2h8MXx8YWR1bHQlMjBtYW4lMjB3YWxraW5nJTIwYmFjayUyMHZpZXd8ZW58MHx8fHwxNzg0MzAyODQyfDA",
+      "creator": "Frank van Hulst",
+      "creator_page": "https://unsplash.com/@photofrank",
+      "query": "adult man walking back view",
+      "image_url": "https://plus.unsplash.com/premium_photo-1676667572282-3f6f50bc781d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMjA3fDB8MXxzZWFyY2h8MXx8YWR1bHQlMjBtYW4lMjB3YWxraW5nJTIwYmFjayUyMHZpZXd8ZW58MHx8fHwxNzg0MzAyODQyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "local_filename": "unsplash_001.jpg"
+    },
+    "split": "train",
+    "image_path": "work/gluteal_detector_unsplash/prepared/dataset/images/train/gluteal_001.jpg"
+  },
+  {
+    "id": "gluteal_044",
+    "box_xyxy": [
+      644,
+      368,
+      719,
+      464
+    ],
+    "width": 1080,
+    "height": 720,
+    "source": {
+      "unsplash_id": "JvUVo08dndQ",
+      "title": "man standing on mountain beside trees",
+      "photo_page": "https://unsplash.com/photos/man-standing-on-mountain-beside-trees-JvUVo08dndQ",
+      "download_location": "https://api.unsplash.com/photos/JvUVo08dndQ/download?ixid=M3wxMjA3fDB8MXxzZWFyY2h8NHx8YWR1bHQlMjBoaWtlciUyMGJhY2slMjB2aWV3fGVufDB8fHx8MTc4NDMwMjg1MHww",
+      "creator": "Robert Bye",
+      "creator_page": "https://unsplash.com/@robertbye",
+      "query": "adult hiker back view",
+      "image_url": "https://images.unsplash.com/photo-1505731266723-9adc6eb6ea96?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMjA3fDB8MXxzZWFyY2h8NHx8YWR1bHQlMjBoaWtlciUyMGJhY2slMjB2aWV3fGVufDB8fHx8MTc4NDMwMjg1MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "local_filename": "unsplash_072.jpg"
+    },
+    "split": "train",
+    "image_path": "work/gluteal_detector_unsplash/prepared/dataset/images/train/gluteal_044.jpg"
+  },
+  {
+    "id": "gluteal_019",
+    "box_xyxy": [
+      453,
+      757,
+      631,
+      968
+    ],
+    "width": 1080,
+    "height": 1397,
+    "source": {
+      "unsplash_id": "1N7u4J76YJU",
+      "title": "woman in black red and white striped long sleeve shirt and white pants walking on green",
+      "photo_page": "https://unsplash.com/photos/woman-in-black-red-and-white-striped-long-sleeve-shirt-and-white-pants-walking-on-green-1N7u4J76YJU",
+      "download_location": "https://api.unsplash.com/photos/1N7u4J76YJU/download?ixid=M3wxMjA3fDB8MXxzZWFyY2h8MTJ8fGFkdWx0JTIwd29tYW4lMjB3YWxraW5nJTIwYmFjayUyMHZpZXd8ZW58MHx8fHwxNzg0MzAyODQ0fDA",
+      "creator": "Carmen Laezza",
+      "creator_page": "https://unsplash.com/@_elleci",
+      "query": "adult woman walking back view",
+      "image_url": "https://images.unsplash.com/photo-1610277103293-62a34e096496?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMjA3fDB8MXxzZWFyY2h8MTJ8fGFkdWx0JTIwd29tYW4lMjB3YWxraW5nJTIwYmFjayUyMHZpZXd8ZW58MHx8fHwxNzg0MzAyODQ0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "local_filename": "unsplash_032.jpg"
+    },
+    "split": "train",
+    "image_path": "work/gluteal_detector_unsplash/prepared/dataset/images/train/gluteal_019.jpg"
+  },
+  {
+    "id": "gluteal_034",
+    "box_xyxy": [
+      624,
+      763,
+      708,
+      859
+    ],
+    "width": 1080,
+    "height": 1621,
+    "source": {
+      "unsplash_id": "O7QfUnm8QzU",
+      "title": "man in white long sleeve shirt and black pants walking on sidewalk during daytime",
+      "photo_page": "https://unsplash.com/photos/man-in-white-long-sleeve-shirt-and-black-pants-walking-on-sidewalk-during-daytime-O7QfUnm8QzU",
+      "download_location": "https://api.unsplash.com/photos/O7QfUnm8QzU/download?ixid=M3wxMjA3fDB8MXxzZWFyY2h8NHx8YWR1bHQlMjB3b21hbiUyMHJ1bm5pbmclMjBiYWNrJTIwdmlld3xlbnwwfHx8fDE3ODQzMDI4NDd8MA",
+      "creator": "Byron Breytenbach",
+      "creator_page": "https://unsplash.com/@ohdiehard",
+      "query": "adult woman running back view",
+      "image_url": "https://images.unsplash.com/photo-1628628652936-2899e3a5876e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMjA3fDB8MXxzZWFyY2h8NHx8YWR1bHQlMjB3b21hbiUyMHJ1bm5pbmclMjBiYWNrJTIwdmlld3xlbnwwfHx8fDE3ODQzMDI4NDd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "local_filename": "unsplash_055.jpg"
+    },
+    "split": "train",
+    "image_path": "work/gluteal_detector_unsplash/prepared/dataset/images/train/gluteal_034.jpg"
+  },
+  {
+    "id": "gluteal_050",
+    "box_xyxy": [
+      531,
+      899,
+      787,
+      1193
+    ],
+    "width": 1080,
+    "height": 1620,
+    "source": {
+      "unsplash_id": "ggzuufxAi7Q",
+      "title": "a person with a backpack standing in a field",
+      "photo_page": "https://unsplash.com/photos/a-person-with-a-backpack-standing-in-a-field-ggzuufxAi7Q",
+      "download_location": "https://api.unsplash.com/photos/ggzuufxAi7Q/download?ixid=M3wxMjA3fDB8MXxzZWFyY2h8MTF8fGFkdWx0JTIwaGlrZXIlMjBiYWNrJTIwdmlld3xlbnwwfHx8fDE3ODQzMDI4NTB8MA",
+      "creator": "Alex Moliski",
+      "creator_page": "https://unsplash.com/@alexmoliski",
+      "query": "adult hiker back view",
+      "image_url": "https://images.unsplash.com/photo-1712673364198-6b429e062c63?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMjA3fDB8MXxzZWFyY2h8MTF8fGFkdWx0JTIwaGlrZXIlMjBiYWNrJTIwdmlld3xlbnwwfHx8fDE3ODQzMDI4NTB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "local_filename": "unsplash_079.jpg"
+    },
+    "split": "train",
+    "image_path": "work/gluteal_detector_unsplash/prepared/dataset/images/train/gluteal_050.jpg"
+  },
+  {
+    "id": "gluteal_042",
+    "box_xyxy": [
+      647,
+      685,
+      776,
+      846
+    ],
+    "width": 1080,
+    "height": 1620,
+    "source": {
+      "unsplash_id": "FJGn2U6c9w0",
+      "title": "Woman walking on a path through autumn trees",
+      "photo_page": "https://unsplash.com/photos/woman-walking-on-a-path-through-autumn-trees-FJGn2U6c9w0",
+      "download_location": "https://api.unsplash.com/photos/FJGn2U6c9w0/download?ixid=M3wxMjA3fDB8MXxzZWFyY2h8MjB8fGFkdWx0JTIwd29tYW4lMjBydW5uaW5nJTIwYmFjayUyMHZpZXd8ZW58MHx8fHwxNzg0MzAyODQ3fDA",
+      "creator": "Kameron Kincade",
+      "creator_page": "https://unsplash.com/@kkincade",
+      "query": "adult woman running back view",
+      "image_url": "https://images.unsplash.com/photo-1758562484952-528f83227697?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMjA3fDB8MXxzZWFyY2h8MjB8fGFkdWx0JTIwd29tYW4lMjBydW5uaW5nJTIwYmFjayUyMHZpZXd8ZW58MHx8fHwxNzg0MzAyODQ3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "local_filename": "unsplash_069.jpg"
+    },
+    "split": "train",
+    "image_path": "work/gluteal_detector_unsplash/prepared/dataset/images/train/gluteal_042.jpg"
+  },
+  {
+    "id": "gluteal_031",
+    "box_xyxy": [
+      346,
+      506,
+      646,
+      607
+    ],
+    "width": 1080,
+    "height": 608,
+    "source": {
+      "unsplash_id": "qDjxSJ3nCLQ",
+      "title": "Overhead shot of mid-adult Caucasian woman with blonde ponytail wearing bright blue athletic shirt and black leggings, jogging on leaf-covered forest trail while wearing fitness armband.",
+      "photo_page": "https://unsplash.com/photos/overhead-shot-of-mid-adult-caucasian-woman-with-blonde-ponytail-wearing-bright-blue-athletic-shirt-and-black-leggings-jogging-on-leaf-covered-forest-trail-while-wearing-fitness-armband-qDjxSJ3nCLQ",
+      "download_location": "https://api.unsplash.com/photos/qDjxSJ3nCLQ/download?ixid=M3wxMjA3fDB8MXxzZWFyY2h8MTJ8fGFkdWx0JTIwbWFuJTIwcnVubmluZyUyMGJhY2slMjB2aWV3fGVufDB8fHx8MTc4NDMwMjg0Nnww",
+      "creator": "Getty Images",
+      "creator_page": "https://unsplash.com/@gettyimages",
+      "query": "adult man running back view",
+      "image_url": "https://plus.unsplash.com/premium_photo-1754262128254-57e5a894cc22?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMjA3fDB8MXxzZWFyY2h8MTJ8fGFkdWx0JTIwbWFuJTIwcnVubmluZyUyMGJhY2slMjB2aWV3fGVufDB8fHx8MTc4NDMwMjg0Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "local_filename": "unsplash_051.jpg"
+    },
+    "split": "train",
+    "image_path": "work/gluteal_detector_unsplash/prepared/dataset/images/train/gluteal_031.jpg"
+  },
+  {
+    "id": "gluteal_029",
+    "box_xyxy": [
+      528,
+      825,
+      574,
+      874
+    ],
+    "width": 1080,
+    "height": 1684,
+    "source": {
+      "unsplash_id": "URfVmXgf62Y",
+      "title": "A person runs through a grassy field at sunset.",
+      "photo_page": "https://unsplash.com/photos/a-person-runs-through-a-grassy-field-at-sunset-URfVmXgf62Y",
+      "download_location": "https://api.unsplash.com/photos/URfVmXgf62Y/download?ixid=M3wxMjA3fDB8MXxzZWFyY2h8OHx8YWR1bHQlMjBtYW4lMjBydW5uaW5nJTIwYmFjayUyMHZpZXd8ZW58MHx8fHwxNzg0MzAyODQ2fDA",
+      "creator": "Freddie Addery",
+      "creator_page": "https://unsplash.com/@freddieaddery",
+      "query": "adult man running back view",
+      "image_url": "https://images.unsplash.com/photo-1768434721723-e750a1372c88?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMjA3fDB8MXxzZWFyY2h8OHx8YWR1bHQlMjBtYW4lMjBydW5uaW5nJTIwYmFjayUyMHZpZXd8ZW58MHx8fHwxNzg0MzAyODQ2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "local_filename": "unsplash_047.jpg"
+    },
+    "split": "train",
+    "image_path": "work/gluteal_detector_unsplash/prepared/dataset/images/train/gluteal_029.jpg"
+  },
+  {
+    "id": "gluteal_021",
+    "box_xyxy": [
+      430,
+      1014,
+      584,
+      1203
+    ],
+    "width": 1080,
+    "height": 1620,
+    "source": {
+      "unsplash_id": "t7AHKSQz-yw",
+      "title": "woman in white dress walking on pathway during daytime",
+      "photo_page": "https://unsplash.com/photos/woman-in-white-dress-walking-on-pathway-during-daytime-t7AHKSQz-yw",
+      "download_location": "https://api.unsplash.com/photos/t7AHKSQz-yw/download?ixid=M3wxMjA3fDB8MXxzZWFyY2h8MTZ8fGFkdWx0JTIwd29tYW4lMjB3YWxraW5nJTIwYmFjayUyMHZpZXd8ZW58MHx8fHwxNzg0MzAyODQ0fDA",
+      "creator": "i m__Prakhar Kont",
+      "creator_page": "https://unsplash.com/@prakhar_kont",
+      "query": "adult woman walking back view",
+      "image_url": "https://images.unsplash.com/photo-1580751001337-6f4df4136539?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMjA3fDB8MXxzZWFyY2h8MTZ8fGFkdWx0JTIwd29tYW4lMjB3YWxraW5nJTIwYmFjayUyMHZpZXd8ZW58MHx8fHwxNzg0MzAyODQ0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "local_filename": "unsplash_036.jpg"
+    },
+    "split": "train",
+    "image_path": "work/gluteal_detector_unsplash/prepared/dataset/images/train/gluteal_021.jpg"
+  },
+  {
+    "id": "gluteal_023",
+    "box_xyxy": [
+      359,
+      1073,
+      680,
+      1427
+    ],
+    "width": 1080,
+    "height": 1620,
+    "source": {
+      "unsplash_id": "hj8nURhRvBM",
+      "title": "woman walking at the street",
+      "photo_page": "https://unsplash.com/photos/woman-walking-at-the-street-hj8nURhRvBM",
+      "download_location": "https://api.unsplash.com/photos/hj8nURhRvBM/download?ixid=M3wxMjA3fDB8MXxzZWFyY2h8MTl8fGFkdWx0JTIwd29tYW4lMjB3YWxraW5nJTIwYmFjayUyMHZpZXd8ZW58MHx8fHwxNzg0MzAyODQ0fDA",
+      "creator": "Jamie McIlhatton",
+      "creator_page": "https://unsplash.com/@jamiegoesoutside",
+      "query": "adult woman walking back view",
+      "image_url": "https://images.unsplash.com/photo-1551908349-9dd93017c30b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMjA3fDB8MXxzZWFyY2h8MTl8fGFkdWx0JTIwd29tYW4lMjB3YWxraW5nJTIwYmFjayUyMHZpZXd8ZW58MHx8fHwxNzg0MzAyODQ0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "local_filename": "unsplash_039.jpg"
+    },
+    "split": "train",
+    "image_path": "work/gluteal_detector_unsplash/prepared/dataset/images/train/gluteal_023.jpg"
+  },
+  {
+    "id": "gluteal_043",
+    "box_xyxy": [
+      457,
+      638,
+      619,
+      717
+    ],
+    "width": 1080,
+    "height": 718,
+    "source": {
+      "unsplash_id": "UVyOfX3v0Ls",
+      "title": "person carrying yellow and black backpack walking between green plants",
+      "photo_page": "https://unsplash.com/photos/person-carrying-yellow-and-black-backpack-walking-between-green-plants-UVyOfX3v0Ls",
+      "download_location": "https://api.unsplash.com/photos/UVyOfX3v0Ls/download?ixid=M3wxMjA3fDB8MXxzZWFyY2h8Mnx8YWR1bHQlMjBoaWtlciUyMGJhY2slMjB2aWV3fGVufDB8fHx8MTc4NDMwMjg1MHww",
+      "creator": "Holly Mandarich",
+      "creator_page": "https://unsplash.com/@hollymandarich",
+      "query": "adult hiker back view",
+      "image_url": "https://images.unsplash.com/photo-1501555088652-021faa106b9b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMjA3fDB8MXxzZWFyY2h8Mnx8YWR1bHQlMjBoaWtlciUyMGJhY2slMjB2aWV3fGVufDB8fHx8MTc4NDMwMjg1MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "local_filename": "unsplash_070.jpg"
+    },
+    "split": "train",
+    "image_path": "work/gluteal_detector_unsplash/prepared/dataset/images/train/gluteal_043.jpg"
+  },
+  {
+    "id": "gluteal_047",
+    "box_xyxy": [
+      402,
+      408,
+      527,
+      540
+    ],
+    "width": 1080,
+    "height": 608,
+    "source": {
+      "unsplash_id": "DjJxfuZuzYY",
+      "title": "man standing on top of mountain facing mountain view",
+      "photo_page": "https://unsplash.com/photos/man-standing-on-top-of-mountain-facing-mountain-view-DjJxfuZuzYY",
+      "download_location": "https://api.unsplash.com/photos/DjJxfuZuzYY/download?ixid=M3wxMjA3fDB8MXxzZWFyY2h8OHx8YWR1bHQlMjBoaWtlciUyMGJhY2slMjB2aWV3fGVufDB8fHx8MTc4NDMwMjg1MHww",
+      "creator": "Presley Roozenburg",
+      "creator_page": "https://unsplash.com/@proozenburg",
+      "query": "adult hiker back view",
+      "image_url": "https://images.unsplash.com/photo-1517398825998-780ca786555f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMjA3fDB8MXxzZWFyY2h8OHx8YWR1bHQlMjBoaWtlciUyMGJhY2slMjB2aWV3fGVufDB8fHx8MTc4NDMwMjg1MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "local_filename": "unsplash_076.jpg"
+    },
+    "split": "train",
+    "image_path": "work/gluteal_detector_unsplash/prepared/dataset/images/train/gluteal_047.jpg"
+  },
+  {
+    "id": "gluteal_037",
+    "box_xyxy": [
+      733,
+      1141,
+      950,
+      1448
+    ],
+    "width": 1080,
+    "height": 1919,
+    "source": {
+      "unsplash_id": "SwdQdZ_5ugw",
+      "title": "Woman walking on a path with a water bottle.",
+      "photo_page": "https://unsplash.com/photos/woman-walking-on-a-path-with-a-water-bottle-SwdQdZ_5ugw",
+      "download_location": "https://api.unsplash.com/photos/SwdQdZ_5ugw/download?ixid=M3wxMjA3fDB8MXxzZWFyY2h8N3x8YWR1bHQlMjB3b21hbiUyMHJ1bm5pbmclMjBiYWNrJTIwdmlld3xlbnwwfHx8fDE3ODQzMDI4NDd8MA",
+      "creator": "Emma",
+      "creator_page": "https://unsplash.com/@bloomingbee",
+      "query": "adult woman running back view",
+      "image_url": "https://images.unsplash.com/photo-1770510314428-23b461af2007?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMjA3fDB8MXxzZWFyY2h8N3x8YWR1bHQlMjB3b21hbiUyMHJ1bm5pbmclMjBiYWNrJTIwdmlld3xlbnwwfHx8fDE3ODQzMDI4NDd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "local_filename": "unsplash_058.jpg"
+    },
+    "split": "train",
+    "image_path": "work/gluteal_detector_unsplash/prepared/dataset/images/train/gluteal_037.jpg"
+  },
+  {
+    "id": "gluteal_033",
+    "box_xyxy": [
+      663,
+      499,
+      714,
+      556
+    ],
+    "width": 1080,
+    "height": 810,
+    "source": {
+      "unsplash_id": "YaVjMZVxDVk",
+      "title": "Woman walking on a road with mountains behind",
+      "photo_page": "https://unsplash.com/photos/woman-walking-on-a-road-with-mountains-behind-YaVjMZVxDVk",
+      "download_location": "https://api.unsplash.com/photos/YaVjMZVxDVk/download?ixid=M3wxMjA3fDB8MXxzZWFyY2h8M3x8YWR1bHQlMjB3b21hbiUyMHJ1bm5pbmclMjBiYWNrJTIwdmlld3xlbnwwfHx8fDE3ODQzMDI4NDd8MA",
+      "creator": "Truong Tuyet Ly",
+      "creator_page": "https://unsplash.com/@liliantruong2603",
+      "query": "adult woman running back view",
+      "image_url": "https://images.unsplash.com/photo-1766300289667-00cb7292bd4a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMjA3fDB8MXxzZWFyY2h8M3x8YWR1bHQlMjB3b21hbiUyMHJ1bm5pbmclMjBiYWNrJTIwdmlld3xlbnwwfHx8fDE3ODQzMDI4NDd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "local_filename": "unsplash_054.jpg"
+    },
+    "split": "train",
+    "image_path": "work/gluteal_detector_unsplash/prepared/dataset/images/train/gluteal_033.jpg"
+  },
+  {
+    "id": "gluteal_045",
+    "box_xyxy": [
+      425,
+      612,
+      624,
+      720
+    ],
+    "width": 1080,
+    "height": 721,
+    "source": {
+      "unsplash_id": "h9m8fO5KsU0",
+      "title": "Trekking in a forest",
+      "photo_page": "https://unsplash.com/photos/trekking-in-a-forest-h9m8fO5KsU0",
+      "download_location": "https://api.unsplash.com/photos/h9m8fO5KsU0/download?ixid=M3wxMjA3fDB8MXxzZWFyY2h8NXx8YWR1bHQlMjBoaWtlciUyMGJhY2slMjB2aWV3fGVufDB8fHx8MTc4NDMwMjg1MHww",
+      "creator": "Curated Lifestyle",
+      "creator_page": "https://unsplash.com/@curatedlifestyle",
+      "query": "adult hiker back view",
+      "image_url": "https://plus.unsplash.com/premium_photo-1726797659876-2e1690f83aea?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMjA3fDB8MXxzZWFyY2h8NXx8YWR1bHQlMjBoaWtlciUyMGJhY2slMjB2aWV3fGVufDB8fHx8MTc4NDMwMjg1MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "local_filename": "unsplash_073.jpg"
+    },
+    "split": "train",
+    "image_path": "work/gluteal_detector_unsplash/prepared/dataset/images/train/gluteal_045.jpg"
+  },
+  {
+    "id": "gluteal_014",
+    "box_xyxy": [
+      460,
+      720,
+      691,
+      961
+    ],
+    "width": 1080,
+    "height": 1633,
+    "source": {
+      "unsplash_id": "B4zds4uZMQ8",
+      "title": "woman in brown long sleeve dress walking on white concrete stairs",
+      "photo_page": "https://unsplash.com/photos/woman-in-brown-long-sleeve-dress-walking-on-white-concrete-stairs-B4zds4uZMQ8",
+      "download_location": "https://api.unsplash.com/photos/B4zds4uZMQ8/download?ixid=M3wxMjA3fDB8MXxzZWFyY2h8M3x8YWR1bHQlMjB3b21hbiUyMHdhbGtpbmclMjBiYWNrJTIwdmlld3xlbnwwfHx8fDE3ODQzMDI4NDR8MA",
+      "creator": "Carlos Torres",
+      "creator_page": "https://unsplash.com/@elcarito",
+      "query": "adult woman walking back view",
+      "image_url": "https://images.unsplash.com/photo-1600187723041-97a0ff3ecd7f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMjA3fDB8MXxzZWFyY2h8M3x8YWR1bHQlMjB3b21hbiUyMHdhbGtpbmclMjBiYWNrJTIwdmlld3xlbnwwfHx8fDE3ODQzMDI4NDR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "local_filename": "unsplash_023.jpg"
+    },
+    "split": "train",
+    "image_path": "work/gluteal_detector_unsplash/prepared/dataset/images/train/gluteal_014.jpg"
+  },
+  {
+    "id": "gluteal_051",
+    "box_xyxy": [
+      231,
+      1210,
+      438,
+      1418
+    ],
+    "width": 1080,
+    "height": 1620,
+    "source": {
+      "unsplash_id": "8FFbSpERHNQ",
+      "title": "a person with a backpack and walking sticks",
+      "photo_page": "https://unsplash.com/photos/a-person-with-a-backpack-and-walking-sticks-8FFbSpERHNQ",
+      "download_location": "https://api.unsplash.com/photos/8FFbSpERHNQ/download?ixid=M3wxMjA3fDB8MXxzZWFyY2h8MTJ8fGFkdWx0JTIwaGlrZXIlMjBiYWNrJTIwdmlld3xlbnwwfHx8fDE3ODQzMDI4NTB8MA",
+      "creator": "Alex Moliski",
+      "creator_page": "https://unsplash.com/@alexmoliski",
+      "query": "adult hiker back view",
+      "image_url": "https://images.unsplash.com/photo-1708647585211-255097b41449?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMjA3fDB8MXxzZWFyY2h8MTJ8fGFkdWx0JTIwaGlrZXIlMjBiYWNrJTIwdmlld3xlbnwwfHx8fDE3ODQzMDI4NTB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "local_filename": "unsplash_080.jpg"
+    },
+    "split": "val",
+    "image_path": "work/gluteal_detector_unsplash/prepared/dataset/images/val/gluteal_051.jpg"
+  },
+  {
+    "id": "gluteal_049",
+    "box_xyxy": [
+      472,
+      840,
+      593,
+      991
+    ],
+    "width": 1080,
+    "height": 1620,
+    "source": {
+      "unsplash_id": "ZaXbddFVzg0",
+      "title": "woman in black tank top and white pants standing on rocky ground near green trees during",
+      "photo_page": "https://unsplash.com/photos/woman-in-black-tank-top-and-white-pants-standing-on-rocky-ground-near-green-trees-during-ZaXbddFVzg0",
+      "download_location": "https://api.unsplash.com/photos/ZaXbddFVzg0/download?ixid=M3wxMjA3fDB8MXxzZWFyY2h8MTB8fGFkdWx0JTIwaGlrZXIlMjBiYWNrJTIwdmlld3xlbnwwfHx8fDE3ODQzMDI4NTB8MA",
+      "creator": "Igor Kyryliuk & Tetiana Kravchenko",
+      "creator_page": "https://unsplash.com/@igor_and_teti",
+      "query": "adult hiker back view",
+      "image_url": "https://images.unsplash.com/photo-1621531518034-94ecf4778186?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMjA3fDB8MXxzZWFyY2h8MTB8fGFkdWx0JTIwaGlrZXIlMjBiYWNrJTIwdmlld3xlbnwwfHx8fDE3ODQzMDI4NTB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "local_filename": "unsplash_078.jpg"
+    },
+    "split": "val",
+    "image_path": "work/gluteal_detector_unsplash/prepared/dataset/images/val/gluteal_049.jpg"
+  },
+  {
+    "id": "gluteal_003",
+    "box_xyxy": [
+      504,
+      782,
+      603,
+      889
+    ],
+    "width": 1080,
+    "height": 1620,
+    "source": {
+      "unsplash_id": "9V1gqH_zt-g",
+      "title": "Person walking down a tree-lined path",
+      "photo_page": "https://unsplash.com/photos/person-walking-down-a-tree-lined-path-9V1gqH_zt-g",
+      "download_location": "https://api.unsplash.com/photos/9V1gqH_zt-g/download?ixid=M3wxMjA3fDB8MXxzZWFyY2h8NXx8YWR1bHQlMjBtYW4lMjB3YWxraW5nJTIwYmFjayUyMHZpZXd8ZW58MHx8fHwxNzg0MzAyODQyfDA",
+      "creator": "Ahmed",
+      "creator_page": "https://unsplash.com/@mutecevvil",
+      "query": "adult man walking back view",
+      "image_url": "https://plus.unsplash.com/premium_photo-1760018690169-3ffe4ee13aa5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMjA3fDB8MXxzZWFyY2h8NXx8YWR1bHQlMjBtYW4lMjB3YWxraW5nJTIwYmFjayUyMHZpZXd8ZW58MHx8fHwxNzg0MzAyODQyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "local_filename": "unsplash_005.jpg"
+    },
+    "split": "val",
+    "image_path": "work/gluteal_detector_unsplash/prepared/dataset/images/val/gluteal_003.jpg"
+  },
+  {
+    "id": "gluteal_028",
+    "box_xyxy": [
+      509,
+      786,
+      695,
+      1009
+    ],
+    "width": 1080,
+    "height": 1620,
+    "source": {
+      "unsplash_id": "TTlAGyF0Hvc",
+      "title": "Man walking away in a grassy field",
+      "photo_page": "https://unsplash.com/photos/man-walking-away-in-a-grassy-field-TTlAGyF0Hvc",
+      "download_location": "https://api.unsplash.com/photos/TTlAGyF0Hvc/download?ixid=M3wxMjA3fDB8MXxzZWFyY2h8N3x8YWR1bHQlMjBtYW4lMjBydW5uaW5nJTIwYmFjayUyMHZpZXd8ZW58MHx8fHwxNzg0MzAyODQ2fDA",
+      "creator": "SHIMO yann",
+      "creator_page": "https://unsplash.com/@ishots_thing",
+      "query": "adult man running back view",
+      "image_url": "https://images.unsplash.com/photo-1758852582387-a132dfb769d2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMjA3fDB8MXxzZWFyY2h8N3x8YWR1bHQlMjBtYW4lMjBydW5uaW5nJTIwYmFjayUyMHZpZXd8ZW58MHx8fHwxNzg0MzAyODQ2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "local_filename": "unsplash_046.jpg"
+    },
+    "split": "val",
+    "image_path": "work/gluteal_detector_unsplash/prepared/dataset/images/val/gluteal_028.jpg"
+  },
+  {
+    "id": "gluteal_038",
+    "box_xyxy": [
+      446,
+      505,
+      509,
+      582
+    ],
+    "width": 1080,
+    "height": 786,
+    "source": {
+      "unsplash_id": "kvmgn9Iqr5c",
+      "title": "Woman hiking in a dense forest landscape",
+      "photo_page": "https://unsplash.com/photos/woman-hiking-in-a-dense-forest-landscape-kvmgn9Iqr5c",
+      "download_location": "https://api.unsplash.com/photos/kvmgn9Iqr5c/download?ixid=M3wxMjA3fDB8MXxzZWFyY2h8OHx8YWR1bHQlMjB3b21hbiUyMHJ1bm5pbmclMjBiYWNrJTIwdmlld3xlbnwwfHx8fDE3ODQzMDI4NDd8MA",
+      "creator": "Alex Moliski",
+      "creator_page": "https://unsplash.com/@alexmoliski",
+      "query": "adult woman running back view",
+      "image_url": "https://images.unsplash.com/photo-1761159021714-66ec1e361b6c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMjA3fDB8MXxzZWFyY2h8OHx8YWR1bHQlMjB3b21hbiUyMHJ1bm5pbmclMjBiYWNrJTIwdmlld3xlbnwwfHx8fDE3ODQzMDI4NDd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "local_filename": "unsplash_059.jpg"
+    },
+    "split": "val",
+    "image_path": "work/gluteal_detector_unsplash/prepared/dataset/images/val/gluteal_038.jpg"
+  },
+  {
+    "id": "gluteal_006",
+    "box_xyxy": [
+      495,
+      457,
+      590,
+      571
+    ],
+    "width": 1080,
+    "height": 720,
+    "source": {
+      "unsplash_id": "Xokpz17GcDQ",
+      "title": "a person standing in the middle of a road",
+      "photo_page": "https://unsplash.com/photos/a-person-standing-in-the-middle-of-a-road-Xokpz17GcDQ",
+      "download_location": "https://api.unsplash.com/photos/Xokpz17GcDQ/download?ixid=M3wxMjA3fDB8MXxzZWFyY2h8OXx8YWR1bHQlMjBtYW4lMjB3YWxraW5nJTIwYmFjayUyMHZpZXd8ZW58MHx8fHwxNzg0MzAyODQyfDA",
+      "creator": "Colin + Meg",
+      "creator_page": "https://unsplash.com/@colinandmeg",
+      "query": "adult man walking back view",
+      "image_url": "https://plus.unsplash.com/premium_photo-1669048780188-246cc3fee78b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMjA3fDB8MXxzZWFyY2h8OXx8YWR1bHQlMjBtYW4lMjB3YWxraW5nJTIwYmFjayUyMHZpZXd8ZW58MHx8fHwxNzg0MzAyODQyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "local_filename": "unsplash_009.jpg"
+    },
+    "split": "val",
+    "image_path": "work/gluteal_detector_unsplash/prepared/dataset/images/val/gluteal_006.jpg"
+  },
+  {
+    "id": "gluteal_035",
+    "box_xyxy": [
+      245,
+      578,
+      420,
+      719
+    ],
+    "width": 1080,
+    "height": 720,
+    "source": {
+      "unsplash_id": "oJxSqm_EfeQ",
+      "title": "Back view of athletic woman jogging while exercising in nature. Copy space.",
+      "photo_page": "https://unsplash.com/photos/back-view-of-athletic-woman-jogging-while-exercising-in-nature-copy-space-oJxSqm_EfeQ",
+      "download_location": "https://api.unsplash.com/photos/oJxSqm_EfeQ/download?ixid=M3wxMjA3fDB8MXxzZWFyY2h8NXx8YWR1bHQlMjB3b21hbiUyMHJ1bm5pbmclMjBiYWNrJTIwdmlld3xlbnwwfHx8fDE3ODQzMDI4NDd8MA",
+      "creator": "Getty Images",
+      "creator_page": "https://unsplash.com/@gettyimages",
+      "query": "adult woman running back view",
+      "image_url": "https://plus.unsplash.com/premium_photo-1664299965168-331288b1330f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMjA3fDB8MXxzZWFyY2h8NXx8YWR1bHQlMjB3b21hbiUyMHJ1bm5pbmclMjBiYWNrJTIwdmlld3xlbnwwfHx8fDE3ODQzMDI4NDd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "local_filename": "unsplash_056.jpg"
+    },
+    "split": "val",
+    "image_path": "work/gluteal_detector_unsplash/prepared/dataset/images/val/gluteal_035.jpg"
+  },
+  {
+    "id": "gluteal_007",
+    "box_xyxy": [
+      455,
+      432,
+      617,
+      618
+    ],
+    "width": 1080,
+    "height": 720,
+    "source": {
+      "unsplash_id": "q0N7VzoVwdM",
+      "title": "Man walks on a wet sidewalk near a traffic light.",
+      "photo_page": "https://unsplash.com/photos/man-walks-on-a-wet-sidewalk-near-a-traffic-light-q0N7VzoVwdM",
+      "download_location": "https://api.unsplash.com/photos/q0N7VzoVwdM/download?ixid=M3wxMjA3fDB8MXxzZWFyY2h8MTB8fGFkdWx0JTIwbWFuJTIwd2Fsa2luZyUyMGJhY2slMjB2aWV3fGVufDB8fHx8MTc4NDMwMjg0Mnww",
+      "creator": "atelierbyvineeth ...",
+      "creator_page": "https://unsplash.com/@atelierbyvineeth",
+      "query": "adult man walking back view",
+      "image_url": "https://images.unsplash.com/photo-1766752568316-920f0e75e95c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMjA3fDB8MXxzZWFyY2h8MTB8fGFkdWx0JTIwbWFuJTIwd2Fsa2luZyUyMGJhY2slMjB2aWV3fGVufDB8fHx8MTc4NDMwMjg0Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "local_filename": "unsplash_010.jpg"
+    },
+    "split": "val",
+    "image_path": "work/gluteal_detector_unsplash/prepared/dataset/images/val/gluteal_007.jpg"
+  },
+  {
+    "id": "gluteal_009",
+    "box_xyxy": [
+      492,
+      744,
+      623,
+      899
+    ],
+    "width": 1080,
+    "height": 1620,
+    "source": {
+      "unsplash_id": "VUmzE1VqA0U",
+      "title": "A man with a backpack standing on a sidewalk",
+      "photo_page": "https://unsplash.com/photos/a-man-with-a-backpack-standing-on-a-sidewalk-VUmzE1VqA0U",
+      "download_location": "https://api.unsplash.com/photos/VUmzE1VqA0U/download?ixid=M3wxMjA3fDB8MXxzZWFyY2h8MTZ8fGFkdWx0JTIwbWFuJTIwd2Fsa2luZyUyMGJhY2slMjB2aWV3fGVufDB8fHx8MTc4NDMwMjg0Mnww",
+      "creator": "Usman Yousaf",
+      "creator_page": "https://unsplash.com/@usmanyousaf",
+      "query": "adult man walking back view",
+      "image_url": "https://images.unsplash.com/photo-1735320857960-90acd99f58a5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMjA3fDB8MXxzZWFyY2h8MTZ8fGFkdWx0JTIwbWFuJTIwd2Fsa2luZyUyMGJhY2slMjB2aWV3fGVufDB8fHx8MTc4NDMwMjg0Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "local_filename": "unsplash_016.jpg"
+    },
+    "split": "test",
+    "image_path": "work/gluteal_detector_unsplash/prepared/dataset/images/test/gluteal_009.jpg"
+  },
+  {
+    "id": "gluteal_015",
+    "box_xyxy": [
+      486,
+      497,
+      732,
+      718
+    ],
+    "width": 1080,
+    "height": 719,
+    "source": {
+      "unsplash_id": "koKXhEvnGig",
+      "title": "a woman walking down a street talking on a cell phone",
+      "photo_page": "https://unsplash.com/photos/a-woman-walking-down-a-street-talking-on-a-cell-phone-koKXhEvnGig",
+      "download_location": "https://api.unsplash.com/photos/koKXhEvnGig/download?ixid=M3wxMjA3fDB8MXxzZWFyY2h8Nnx8YWR1bHQlMjB3b21hbiUyMHdhbGtpbmclMjBiYWNrJTIwdmlld3xlbnwwfHx8fDE3ODQzMDI4NDR8MA",
+      "creator": "István Szitás",
+      "creator_page": "https://unsplash.com/@istvanszitas",
+      "query": "adult woman walking back view",
+      "image_url": "https://images.unsplash.com/photo-1697287923001-8d6a97e0e5c6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMjA3fDB8MXxzZWFyY2h8Nnx8YWR1bHQlMjB3b21hbiUyMHdhbGtpbmclMjBiYWNrJTIwdmlld3xlbnwwfHx8fDE3ODQzMDI4NDR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "local_filename": "unsplash_026.jpg"
+    },
+    "split": "test",
+    "image_path": "work/gluteal_detector_unsplash/prepared/dataset/images/test/gluteal_015.jpg"
+  },
+  {
+    "id": "gluteal_016",
+    "box_xyxy": [
+      630,
+      777,
+      814,
+      994
+    ],
+    "width": 1080,
+    "height": 1620,
+    "source": {
+      "unsplash_id": "2JyYD1yNYNw",
+      "title": "woman in white long sleeve shirt and black pants standing on dock during daytime",
+      "photo_page": "https://unsplash.com/photos/woman-in-white-long-sleeve-shirt-and-black-pants-standing-on-dock-during-daytime-2JyYD1yNYNw",
+      "download_location": "https://api.unsplash.com/photos/2JyYD1yNYNw/download?ixid=M3wxMjA3fDB8MXxzZWFyY2h8N3x8YWR1bHQlMjB3b21hbiUyMHdhbGtpbmclMjBiYWNrJTIwdmlld3xlbnwwfHx8fDE3ODQzMDI4NDR8MA",
+      "creator": "Garth Manthe",
+      "creator_page": "https://unsplash.com/@garth_manthe",
+      "query": "adult woman walking back view",
+      "image_url": "https://images.unsplash.com/photo-1581684802436-d1ed051c0b76?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMjA3fDB8MXxzZWFyY2h8N3x8YWR1bHQlMjB3b21hbiUyMHdhbGtpbmclMjBiYWNrJTIwdmlld3xlbnwwfHx8fDE3ODQzMDI4NDR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "local_filename": "unsplash_027.jpg"
+    },
+    "split": "test",
+    "image_path": "work/gluteal_detector_unsplash/prepared/dataset/images/test/gluteal_016.jpg"
+  },
+  {
+    "id": "gluteal_018",
+    "box_xyxy": [
+      339,
+      341,
+      602,
+      642
+    ],
+    "width": 1080,
+    "height": 720,
+    "source": {
+      "unsplash_id": "f1aktzhgn3Q",
+      "title": "a woman in a green dress standing in a field",
+      "photo_page": "https://unsplash.com/photos/a-woman-in-a-green-dress-standing-in-a-field-f1aktzhgn3Q",
+      "download_location": "https://api.unsplash.com/photos/f1aktzhgn3Q/download?ixid=M3wxMjA3fDB8MXxzZWFyY2h8MTF8fGFkdWx0JTIwd29tYW4lMjB3YWxraW5nJTIwYmFjayUyMHZpZXd8ZW58MHx8fHwxNzg0MzAyODQ0fDA",
+      "creator": "Alexey Demidov",
+      "creator_page": "https://unsplash.com/@alexeydemidov",
+      "query": "adult woman walking back view",
+      "image_url": "https://images.unsplash.com/photo-1650508310974-a51d0ec139b6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMjA3fDB8MXxzZWFyY2h8MTF8fGFkdWx0JTIwd29tYW4lMjB3YWxraW5nJTIwYmFjayUyMHZpZXd8ZW58MHx8fHwxNzg0MzAyODQ0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "local_filename": "unsplash_031.jpg"
+    },
+    "split": "test",
+    "image_path": "work/gluteal_detector_unsplash/prepared/dataset/images/test/gluteal_018.jpg"
+  },
+  {
+    "id": "gluteal_048",
+    "box_xyxy": [
+      244,
+      963,
+      404,
+      1143
+    ],
+    "width": 1080,
+    "height": 1623,
+    "source": {
+      "unsplash_id": "IuVpjOktjyo",
+      "title": "a woman standing on top of a rock next to a forest",
+      "photo_page": "https://unsplash.com/photos/a-woman-standing-on-top-of-a-rock-next-to-a-forest-IuVpjOktjyo",
+      "download_location": "https://api.unsplash.com/photos/IuVpjOktjyo/download?ixid=M3wxMjA3fDB8MXxzZWFyY2h8OXx8YWR1bHQlMjBoaWtlciUyMGJhY2slMjB2aWV3fGVufDB8fHx8MTc4NDMwMjg1MHww",
+      "creator": "Natalia Blauth",
+      "creator_page": "https://unsplash.com/@nataliablauth",
+      "query": "adult hiker back view",
+      "image_url": "https://plus.unsplash.com/premium_photo-1675461587635-0de117419386?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMjA3fDB8MXxzZWFyY2h8OXx8YWR1bHQlMjBoaWtlciUyMGJhY2slMjB2aWV3fGVufDB8fHx8MTc4NDMwMjg1MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "local_filename": "unsplash_077.jpg"
+    },
+    "split": "test",
+    "image_path": "work/gluteal_detector_unsplash/prepared/dataset/images/test/gluteal_048.jpg"
+  },
+  {
+    "id": "gluteal_002",
+    "box_xyxy": [
+      287,
+      692,
+      508,
+      934
+    ],
+    "width": 1080,
+    "height": 1620,
+    "source": {
+      "unsplash_id": "OdAg9P3nDnY",
+      "title": "man in black t-shirt and blue denim jeans standing on rock formation during daytime",
+      "photo_page": "https://unsplash.com/photos/man-in-black-t-shirt-and-blue-denim-jeans-standing-on-rock-formation-during-daytime-OdAg9P3nDnY",
+      "download_location": "https://api.unsplash.com/photos/OdAg9P3nDnY/download?ixid=M3wxMjA3fDB8MXxzZWFyY2h8Mnx8YWR1bHQlMjBtYW4lMjB3YWxraW5nJTIwYmFjayUyMHZpZXd8ZW58MHx8fHwxNzg0MzAyODQyfDA",
+      "creator": "Ehsan ahmadnejad",
+      "creator_page": "https://unsplash.com/@ehsan_",
+      "query": "adult man walking back view",
+      "image_url": "https://images.unsplash.com/photo-1629094608598-79e9bf8a4a8b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMjA3fDB8MXxzZWFyY2h8Mnx8YWR1bHQlMjBtYW4lMjB3YWxraW5nJTIwYmFjayUyMHZpZXd8ZW58MHx8fHwxNzg0MzAyODQyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "local_filename": "unsplash_002.jpg"
+    },
+    "split": "test",
+    "image_path": "work/gluteal_detector_unsplash/prepared/dataset/images/test/gluteal_002.jpg"
+  },
+  {
+    "id": "gluteal_008",
+    "box_xyxy": [
+      472,
+      973,
+      658,
+      1178
+    ],
+    "width": 1080,
+    "height": 1619,
+    "source": {
+      "unsplash_id": "RMoBBf0Yenk",
+      "title": "a man walking down a sidewalk",
+      "photo_page": "https://unsplash.com/photos/a-man-walking-down-a-sidewalk-RMoBBf0Yenk",
+      "download_location": "https://api.unsplash.com/photos/RMoBBf0Yenk/download?ixid=M3wxMjA3fDB8MXxzZWFyY2h8MTF8fGFkdWx0JTIwbWFuJTIwd2Fsa2luZyUyMGJhY2slMjB2aWV3fGVufDB8fHx8MTc4NDMwMjg0Mnww",
+      "creator": "JETBU",
+      "creator_page": "https://unsplash.com/@uhhjet",
+      "query": "adult man walking back view",
+      "image_url": "https://images.unsplash.com/photo-1661221648661-d63ffe019ec3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMjA3fDB8MXxzZWFyY2h8MTF8fGFkdWx0JTIwbWFuJTIwd2Fsa2luZyUyMGJhY2slMjB2aWV3fGVufDB8fHx8MTc4NDMwMjg0Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "local_filename": "unsplash_011.jpg"
+    },
+    "split": "test",
+    "image_path": "work/gluteal_detector_unsplash/prepared/dataset/images/test/gluteal_008.jpg"
+  },
+  {
+    "id": "gluteal_041",
+    "box_xyxy": [
+      464,
+      973,
+      584,
+      1126
+    ],
+    "width": 1080,
+    "height": 1618,
+    "source": {
+      "unsplash_id": "Z5ixZRq2HpM",
+      "title": "Active and sporty woman runner is exercising in colorful autumn nature",
+      "photo_page": "https://unsplash.com/photos/active-and-sporty-woman-runner-is-exercising-in-colorful-autumn-nature-Z5ixZRq2HpM",
+      "download_location": "https://api.unsplash.com/photos/Z5ixZRq2HpM/download?ixid=M3wxMjA3fDB8MXxzZWFyY2h8MTd8fGFkdWx0JTIwd29tYW4lMjBydW5uaW5nJTIwYmFjayUyMHZpZXd8ZW58MHx8fHwxNzg0MzAyODQ3fDA",
+      "creator": "Getty Images",
+      "creator_page": "https://unsplash.com/@gettyimages",
+      "query": "adult woman running back view",
+      "image_url": "https://plus.unsplash.com/premium_photo-1663127245591-5522268dde47?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMjA3fDB8MXxzZWFyY2h8MTd8fGFkdWx0JTIwd29tYW4lMjBydW5uaW5nJTIwYmFjayUyMHZpZXd8ZW58MHx8fHwxNzg0MzAyODQ3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "local_filename": "unsplash_066.jpg"
+    },
+    "split": "test",
+    "image_path": "work/gluteal_detector_unsplash/prepared/dataset/images/test/gluteal_041.jpg"
+  }
+]
