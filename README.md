@@ -4,7 +4,7 @@ Mini-model reproductibil cu Python, OpenCV și YOLO26n. Detectează un
 dreptunghi pentru regiunea gluteală a unui adult îmbrăcat, fotografiat din
 spate, în special în scene de mers, alergare sau drumeție.
 
-![Exemplu de detecție](evaluation/detect_image_demo.jpg)
+![Exemplu actualizat: detecția regiunii gluteale](evaluation/detect_image_demo.jpg)
 
 ## Ce s-a îmbunătățit
 
@@ -20,6 +20,13 @@ inițială. Comparația folosește exact aceleași 8 imagini de test:
 
 Testul este mic, deci valorile trebuie interpretate ca rezultate ale acestui
 demo, nu ca o garanție pentru imagini arbitrare.
+
+### Predicții pe testul fix
+
+În comparația de mai jos, albastru este dreptunghiul de referință, iar galben
+este predicția modelului nou:
+
+![Predicțiile modelului nou pe cele 8 imagini de test](evaluation/test_predictions_sheet.jpg)
 
 ## Pornire rapidă
 
