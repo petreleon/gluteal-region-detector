@@ -13,12 +13,18 @@ import yaml
 from ultralytics import YOLO
 
 
-def draw_test_predictions(model: YOLO, image_dir: Path, output_dir: Path, confidence: float) -> list[dict]:
+def draw_test_predictions(
+    model: YOLO,
+    image_dir: Path,
+    output_dir: Path,
+    confidence: float,
+    imgsz: int,
+) -> list[dict]:
     output_dir.mkdir(parents=True, exist_ok=True)
     summaries: list[dict] = []
     for image_path in sorted(image_dir.glob("*.jpg")):
         image = cv2.imread(str(image_path))
-        result = model.predict(image, imgsz=416, conf=confidence, verbose=False)[0]
+        result = model.predict(image, imgsz=imgsz, conf=confidence, iou=0.35, verbose=False)[0]
         predicted = []
         if result.boxes is not None:
             for box, score in zip(result.boxes.xyxy.cpu().numpy(), result.boxes.conf.cpu().numpy()):
@@ -55,6 +61,7 @@ def main() -> None:
     parser.add_argument("--output", type=Path, required=True)
     parser.add_argument("--work-project", type=Path, required=True)
     parser.add_argument("--confidence", type=float, default=0.25)
+    parser.add_argument("--imgsz", type=int, default=640)
     args = parser.parse_args()
 
     args.output.mkdir(parents=True, exist_ok=True)
@@ -62,22 +69,32 @@ def main() -> None:
     metrics = model.val(
         data=str(args.data),
         split="test",
-        imgsz=416,
+        imgsz=args.imgsz,
         batch=4,
         device="cpu",
         workers=0,
-        project=str(args.work_project),
+        project=str(args.work_project.resolve()),
         name="test_metrics",
         exist_ok=True,
         plots=True,
     )
     yaml_config = yaml.safe_load(args.data.read_text(encoding="utf-8"))
-    test_images = Path(yaml_config["path"]) / yaml_config["test"]
-    predictions = draw_test_predictions(model, test_images, args.output / "test_predictions", args.confidence)
+    data_root = Path(yaml_config["path"])
+    if not data_root.is_absolute():
+        data_root = (args.data.resolve().parent / data_root).resolve()
+    test_images = data_root / yaml_config["test"]
+    predictions = draw_test_predictions(
+        model,
+        test_images,
+        args.output / "test_predictions",
+        args.confidence,
+        args.imgsz,
+    )
     report = {
         "split": "test",
         "images": len(predictions),
         "confidence_threshold": args.confidence,
+        "image_size": args.imgsz,
         "metrics": {
             "precision": round(float(metrics.box.mp), 4),
             "recall": round(float(metrics.box.mr), 4),
@@ -88,9 +105,7 @@ def main() -> None:
         "legend": "blue = reference label; yellow = trained model prediction",
     }
     (args.output / "test_metrics.json").write_text(json.dumps(report, indent=2), encoding="utf-8")
-    # With a relative project path Ultralytics writes beneath runs/detect.
-    # Use the same normalized location used by model.val for its plot files.
-    val_dir = Path("runs/detect") / args.work_project / "test_metrics"
+    val_dir = args.work_project.resolve() / "test_metrics"
     for name in [
         "confusion_matrix.png",
         "confusion_matrix_normalized.png",

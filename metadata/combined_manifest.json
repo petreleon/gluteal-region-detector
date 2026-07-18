@@ -1,0 +1,22 @@
+{
+  "seed": 42,
+  "validation_fraction": 0.15,
+  "baseline_sources": 51,
+  "extra_sources": 106,
+  "source_overlap": 0,
+  "fixed_test_source_ids": [
+    "VUmzE1VqA0U",
+    "koKXhEvnGig",
+    "2JyYD1yNYNw",
+    "f1aktzhgn3Q",
+    "IuVpjOktjyo",
+    "OdAg9P3nDnY",
+    "RMoBBf0Yenk",
+    "Z5ixZRq2HpM"
+  ],
+  "counts": {
+    "train": 127,
+    "val": 22,
+    "test": 8
+  }
+}

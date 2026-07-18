@@ -2,49 +2,117 @@
   "split": "test",
   "images": 8,
   "confidence_threshold": 0.2,
+  "image_size": 640,
   "metrics": {
-    "precision": 0.9122,
-    "recall": 0.25,
-    "map50": 0.3383,
-    "map50_95": 0.1143
+    "precision": 0.9452,
+    "recall": 0.625,
+    "map50": 0.7511,
+    "map50_95": 0.5124
   },
   "per_image_predictions": [
     {
       "image": "gluteal_002.jpg",
-      "predictions": []
+      "predictions": [
+        {
+          "xyxy": [
+            297,
+            676,
+            518,
+            926
+          ],
+          "confidence": 0.7791
+        },
+        {
+          "xyxy": [
+            298,
+            667,
+            521,
+            941
+          ],
+          "confidence": 0.3851
+        },
+        {
+          "xyxy": [
+            300,
+            669,
+            513,
+            908
+          ],
+          "confidence": 0.3457
+        }
+      ]
     },
     {
       "image": "gluteal_008.jpg",
-      "predictions": []
+      "predictions": [
+        {
+          "xyxy": [
+            470,
+            952,
+            658,
+            1175
+          ],
+          "confidence": 0.8429
+        }
+      ]
     },
     {
       "image": "gluteal_009.jpg",
-      "predictions": []
+      "predictions": [
+        {
+          "xyxy": [
+            484,
+            743,
+            621,
+            913
+          ],
+          "confidence": 0.8487
+        },
+        {
+          "xyxy": [
+            491,
+            732,
+            619,
+            902
+          ],
+          "confidence": 0.4522
+        }
+      ]
     },
     {
       "image": "gluteal_015.jpg",
-      "predictions": []
+      "predictions": [
+        {
+          "xyxy": [
+            485,
+            509,
+            733,
+            719
+          ],
+          "confidence": 0.253
+        }
+      ]
     },
     {
       "image": "gluteal_016.jpg",
       "predictions": [
         {
           "xyxy": [
-            642,
-            903,
-            784,
-            1048
+            625,
+            785,
+            806,
+            1005
           ],
-          "confidence": 0.3486
+          "confidence": 0.8596
         },
         {
           "xyxy": [
-            648,
-            912,
-            795,
-            1039
+            625,
+            786,
+            812,
+            1036
           ],
-          "confidence": 0.3014
+          "confidence": 0.2121
         }
       ]
     },
@@ -57,73 +125,18 @@
       "predictions": [
         {
           "xyxy": [
-            457,
-            978,
-            583,
-            1125
-          ],
-          "confidence": 0.4116
-        },
-        {
-          "xyxy": [
-            462,
-            982,
-            593,
-            1131
-          ],
-          "confidence": 0.2949
-        },
-        {
-          "xyxy": [
             458,
-            970,
-            589,
-            1113
+            968,
+            585,
+            1106
           ],
-          "confidence": 0.2474
-        },
-        {
-          "xyxy": [
-            455,
-            962,
-            582,
-            1109
-          ],
-          "confidence": 0.2404
+          "confidence": 0.9296
         }
       ]
     },
     {
       "image": "gluteal_048.jpg",
-      "predictions": [
-        {
-          "xyxy": [
-            230,
-            1019,
-            409,
-            1176
-          ],
-          "confidence": 0.2766
-        },
-        {
-          "xyxy": [
-            222,
-            1029,
-            399,
-            1172
-          ],
-          "confidence": 0.219
-        },
-        {
-          "xyxy": [
-            219,
-            1043,
-            403,
-            1224
-          ],
-          "confidence": 0.2008
-        }
-      ]
+      "predictions": []
     }
   ],
   "legend": "blue = reference label; yellow = trained model prediction"

@@ -53,39 +53,57 @@ def main() -> None:
     parser.add_argument("--output", type=Path, required=True)
     parser.add_argument("--limit", type=int, default=80)
     parser.add_argument("--per-query", type=int, default=25)
+    parser.add_argument("--start-page", type=int, default=1)
+    parser.add_argument("--pages", type=int, default=1)
+    parser.add_argument("--prefix", default="unsplash")
+    parser.add_argument(
+        "--exclude-sources",
+        type=Path,
+        action="append",
+        default=[],
+        help="sources.json files whose Unsplash IDs must not be downloaded again.",
+    )
     args = parser.parse_args()
     raw_dir = args.output / "raw"
     raw_dir.mkdir(parents=True, exist_ok=True)
 
     candidates: list[dict] = []
     seen_ids: set[str] = set()
+    for source_path in args.exclude_sources:
+        for item in json.loads(source_path.read_text(encoding="utf-8")):
+            if item.get("unsplash_id"):
+                seen_ids.add(item["unsplash_id"])
     for query in QUERIES:
-        url = f"{SEARCH_URL}?{urlencode({'query': query, 'per_page': args.per_query, 'page': 1})}"
-        response = get_json(url)
-        for item in response.get("results", []):
-            description = " ".join(
-                value or "" for value in [item.get("alt_description"), item.get("description"), item.get("slug")]
-            ).lower()
-            if item["id"] in seen_ids or any(word in description for word in UNWANTED_WORDS):
-                continue
-            seen_ids.add(item["id"])
-            candidates.append(
-                {
-                    "unsplash_id": item["id"],
-                    "title": item.get("alt_description") or item.get("slug") or item["id"],
-                    "photo_page": item["links"]["html"],
-                    "download_location": item["links"].get("download_location"),
-                    "creator": item.get("user", {}).get("name"),
-                    "creator_page": item.get("user", {}).get("links", {}).get("html"),
-                    "query": query,
-                    "image_url": item["urls"]["regular"],
-                }
-            )
-        time.sleep(0.5)
+        for page in range(args.start_page, args.start_page + args.pages):
+            url = f"{SEARCH_URL}?{urlencode({'query': query, 'per_page': args.per_query, 'page': page})}"
+            response = get_json(url)
+            for item in response.get("results", []):
+                description = " ".join(
+                    value or "" for value in [item.get("alt_description"), item.get("description"), item.get("slug")]
+                ).lower()
+                if item["id"] in seen_ids or any(word in description for word in UNWANTED_WORDS):
+                    continue
+                seen_ids.add(item["id"])
+                candidates.append(
+                    {
+                        "unsplash_id": item["id"],
+                        "title": item.get("alt_description") or item.get("slug") or item["id"],
+                        "photo_page": item["links"]["html"],
+                        "download_location": item["links"].get("download_location"),
+                        "creator": item.get("user", {}).get("name"),
+                        "creator_page": item.get("user", {}).get("links", {}).get("html"),
+                        "query": query,
+                        "search_page": page,
+                        "image_url": item["urls"]["regular"],
+                    }
+                )
+            time.sleep(0.5)
 
     saved: list[dict] = []
-    for index, record in enumerate(candidates[: args.limit], start=1):
-        filename = f"unsplash_{index:03d}.jpg"
+    for record in candidates:
+        if len(saved) >= args.limit:
+            break
+        filename = f"{args.prefix}_{len(saved) + 1:03d}.jpg"
         if download(record["image_url"], raw_dir / filename):
             record["local_filename"] = filename
             saved.append(record)

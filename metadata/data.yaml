@@ -1,4 +1,4 @@
-path: /Users/petreleon/Documents/Codex/2026-07-17/vr/work/gluteal_detector_unsplash/prepared/dataset
+path: ../work/base/prepared/dataset
 train: images/train
 val: images/val
 test: images/test

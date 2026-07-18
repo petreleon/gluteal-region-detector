@@ -16,13 +16,14 @@ def main() -> None:
     parser.add_argument("--input", type=Path, required=True)
     parser.add_argument("--output", type=Path, required=True)
     parser.add_argument("--confidence", type=float, default=0.20)
+    parser.add_argument("--imgsz", type=int, default=640)
     args = parser.parse_args()
 
     image = cv2.imread(str(args.input))
     if image is None:
         raise FileNotFoundError(args.input)
     model = YOLO(args.model)
-    result = model.predict(image, imgsz=416, conf=args.confidence, iou=0.35, verbose=False)[0]
+    result = model.predict(image, imgsz=args.imgsz, conf=args.confidence, iou=0.35, verbose=False)[0]
 
     if result.boxes is not None and len(result.boxes):
         scores = result.boxes.conf.cpu().numpy()
